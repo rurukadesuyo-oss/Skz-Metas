@@ -244,5 +244,11 @@
     "meta": 385000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Thunderous",
+    "meta": 360000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
