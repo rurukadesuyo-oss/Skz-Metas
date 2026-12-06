@@ -256,5 +256,11 @@
     "meta": 65000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Red Lights (Bang Chan, Hyunjin)",
+    "meta": 265000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
