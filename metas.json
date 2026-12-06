@@ -250,5 +250,11 @@
     "meta": 360000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "BLEEP",
+    "meta": 65000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
