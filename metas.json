@@ -274,5 +274,11 @@
     "meta": 135000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "DOMINO",
+    "meta": 165000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
