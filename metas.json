@@ -178,5 +178,11 @@
     "meta": 85000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Christmas EveL",
+    "meta": 145000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
