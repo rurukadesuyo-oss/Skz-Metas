@@ -202,5 +202,11 @@
     "meta": 475000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Super Bowl",
+    "meta": 105000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
