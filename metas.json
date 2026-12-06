@@ -226,5 +226,11 @@
     "meta": 65000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Secret Secret",
+    "meta": 55000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
