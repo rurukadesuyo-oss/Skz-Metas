@@ -238,5 +238,11 @@
     "meta": 90000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "S-Class",
+    "meta": 385000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
