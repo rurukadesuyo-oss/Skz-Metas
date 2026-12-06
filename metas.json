@@ -286,5 +286,11 @@
     "meta": 95000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Hall of Fame",
+    "meta": 120000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
