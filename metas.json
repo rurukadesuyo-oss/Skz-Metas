@@ -190,5 +190,11 @@
     "meta": 70000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Collision",
+    "meta": 75000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
