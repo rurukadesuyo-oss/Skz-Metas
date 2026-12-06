@@ -184,5 +184,11 @@
     "meta": 145000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "BLIND SPOT",
+    "meta": 70000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
