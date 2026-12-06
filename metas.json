@@ -244,5 +244,11 @@
     "meta": 200000000,
     "tipo": "playlist",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "HALLUCINATION (I.N)",
+    "meta": 55000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
