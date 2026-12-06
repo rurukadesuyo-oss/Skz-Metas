@@ -196,5 +196,11 @@
     "meta": 75000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Chk Chk Boom",
+    "meta": 475000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
