@@ -172,5 +172,11 @@
     "meta": 55000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Railway (Bang Chan)",
+    "meta": 85000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
