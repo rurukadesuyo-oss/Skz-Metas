@@ -232,5 +232,11 @@
     "meta": 155000000,
     "tipo": "postagem",
     "plataforma": "spotify"
+  },
+  {
+    "musica": "Stray Kids",
+    "meta": 90000000,
+    "tipo": "postagem",
+    "plataforma": "spotify"
   }
 ]
